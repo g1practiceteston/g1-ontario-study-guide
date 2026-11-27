@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://g1practiceteston.github.io/g1-ontario-study-guide/sitemap.xml
